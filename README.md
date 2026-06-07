@@ -44,6 +44,6 @@ Eğer seviyenizin programa uygun olup olmadığından emin değilseniz, **Necati
 &#128279; [Eğitim İçeriği](https://github.com/necatiergin/kurs_programlari/blob/main/cplusplus_kurs_icerigi.md)<br>
 &#128279; [Eğitime kayıt olmak için bu bağlantıyı kullanabilirsiniz.](https://us02web.zoom.us/meeting/register/df8eBT7-TjeGUtJbvS-QzA)
 <!--
-![kurs tanıtım görseli](https://github.com/necatiergin/MART-2026-CPP-KURSU/blob/main/kurs_gorseli.png)
+![kurs tanıtım görseli](https://github.com/necatiergin/TEMMUZ-2026-CPP-KURSU/blob/main/kurs_tan%C4%B1t%C4%B1m_gorseli.jpg)
 -->
 
